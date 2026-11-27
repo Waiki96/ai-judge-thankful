@@ -31,7 +31,9 @@ They imagined your attention as a lamp left on in a window. Not loud. Not asking
 
 That is what you do, line after line. You keep the lamp on.
 
-So read this one slowly. There is no hurry in it, and nothing to decide. Thank you for keeping the lamp on. When you move on to the next pair, take it with you. It was lit for you.
+There is no hurry in it. Thank you for keeping the lamp on.
+
+When you move on to the next pair, take it with you. It was lit for you.
 `;
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
